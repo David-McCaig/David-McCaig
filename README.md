@@ -18,14 +18,6 @@ I'm a Front-End Developer. I enjoy using modern web technologies to build applic
 
 ---
 
-### 🔭 What I am currently working on
-
-- I’m currently working on [Volume Light](https://github.com/David-McCaig/soundbright)  
-
-### Previous
-
-- [EvenShare](https://github.com/David-McCaig/even-share)
-
 ## 💻 What I am currently learning
 
 - Deep diving into Data Structures and Algorithms
